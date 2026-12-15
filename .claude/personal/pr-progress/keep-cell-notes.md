@@ -9,6 +9,7 @@ Plan
 Done
 - Implementation, tests, skill rule, process doc; hooks pass on fb216a9 (main)
 - Committed 8e32dc3, draft PR #266 open
+- Local CI green on 8e32dc3's tree: 1839 passed, 131 skipped; posted on the PR
 
 Next
-- Local CI (scripts/run_continuous_integration_locally.sh) on 8e32dc3; post the result on the PR
+- Review by the user
