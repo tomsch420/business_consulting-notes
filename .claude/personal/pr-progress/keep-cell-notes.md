@@ -8,7 +8,7 @@ Plan
 
 Done
 - Implementation, tests, skill rule, process doc; hooks pass on fb216a9 (main)
+- Committed 8e32dc3, draft PR #266 open
 
 Next
-- Local CI (scripts/run_continuous_integration_locally.sh) on fb216a9 + working tree
-- Commit and draft PR once the user agrees
+- Local CI (scripts/run_continuous_integration_locally.sh) on 8e32dc3; post the result on the PR
