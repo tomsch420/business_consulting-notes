@@ -7,8 +7,8 @@ Plan
 - Verify the whole suite locally (CI over its limit), then commit, push, draft PR
 
 Done
-- Implementation, tests, skill rule, process doc; hooks pass
+- Implementation, tests, skill rule, process doc; hooks pass on fb216a9 (main)
 
 Next
-- Finish the batched local suite run, compare failures against main
+- Local CI (scripts/run_continuous_integration_locally.sh) on fb216a9 + working tree
 - Commit and draft PR once the user agrees
